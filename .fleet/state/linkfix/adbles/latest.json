@@ -3,16 +3,16 @@
   "label": "애드블스 허브",
   "domain": "adbles.com",
   "repo": "psaksg-debug/teogisa",
-  "scannedAt": "2026-12-01T15:33:11.782Z",
+  "scannedAt": "2026-12-02T21:15:17.968Z",
   "pagesCrawled": 97,
   "sitemapUrls": 71,
   "externalChecked": 125,
   "summary": {
     "high": 1,
-    "medium": 16,
-    "low": 3
+    "medium": 15,
+    "low": 24
   },
-  "occurrences": 45,
+  "occurrences": 65,
   "findings": [
     {
       "severity": "high",
@@ -92,16 +92,6 @@
       "status": 404,
       "refs": 1,
       "text": "질병 정보 자세히 보기 ↗",
-      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
-    },
-    {
-      "severity": "medium",
-      "kind": "dead-external-link",
-      "page": "https://adbles.com/posts/after-retirement-four-insurances-what-to-do",
-      "href": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031639747",
-      "status": 404,
-      "refs": 2,
-      "text": "국가법령정보센터 · 산업재해보상보험법 제88조 수급권의 보호",
       "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
     },
     {
@@ -216,6 +206,15 @@
     {
       "severity": "low",
       "kind": "external-unreachable",
+      "page": "https://adbles.com/health",
+      "href": "https://www.youtube.com/watch?v=vX2nQeSuoFE",
+      "status": 0,
+      "error": "fetch failed",
+      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
       "page": "https://adbles.com/posts/unemployment-benefit-180-days-insured-period-how-to-count",
       "href": "https://ei.work24.go.kr/ei/eim/eg/ei/eiEminsr/retrievePb191Info.do",
       "status": 0,
@@ -227,6 +226,186 @@
       "kind": "external-unreachable",
       "page": "https://adbles.com/posts/national-pension-early-vs-deferred",
       "href": "https://100lifeplan.fss.or.kr",
+      "status": 0,
+      "error": "fetch failed",
+      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
+      "page": "https://adbles.com/posts/vibe-coding-basics-7",
+      "href": "https://www.youtube.com/watch?v=K6Rsy-pHBi0",
+      "status": 0,
+      "error": "fetch failed",
+      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
+      "page": "https://adbles.com/posts/health-insurance-after-retirement-three-checks",
+      "href": "https://www.youtube.com/watch?v=D-5p431l-qY",
+      "status": 0,
+      "error": "fetch failed",
+      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
+      "page": "https://adbles.com/posts/ai-first-income-five-methods-seven-day-plan",
+      "href": "https://www.youtube.com/watch?v=qEVZ7AgB7zI",
+      "status": 0,
+      "error": "fetch failed",
+      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
+      "page": "https://adbles.com/posts/2026-unemployment-credit-guide",
+      "href": "https://www.youtube.com/watch?v=z08sPVTv39M",
+      "status": 0,
+      "error": "fetch failed",
+      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
+      "page": "https://adbles.com/posts/vibe-coding-bootcamp-15",
+      "href": "https://www.youtube.com/watch?v=P3jFI-VpyLg",
+      "status": 0,
+      "error": "fetch failed",
+      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
+      "page": "https://adbles.com/posts/vibe-coding-bootcamp-15",
+      "href": "https://www.youtube.com/watch?v=P3jFI-VpyLg&t=10219s",
+      "status": 0,
+      "error": "fetch failed",
+      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
+      "page": "https://adbles.com/posts/vibe-coding-bootcamp-15",
+      "href": "https://www.youtube.com/playlist?list=PLU9-uwewPMe27GtNWsIorePtRO_3vwidD",
+      "status": 0,
+      "error": "fetch failed",
+      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
+      "page": "https://adbles.com/posts/vibe-coding-bootcamp-14",
+      "href": "https://www.youtube.com/watch?v=P3jFI-VpyLg&t=9486s",
+      "status": 0,
+      "error": "fetch failed",
+      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
+      "page": "https://adbles.com/posts/vibe-coding-bootcamp-13",
+      "href": "https://www.youtube.com/watch?v=P3jFI-VpyLg&t=8712s",
+      "status": 0,
+      "error": "fetch failed",
+      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
+      "page": "https://adbles.com/posts/vibe-coding-bootcamp-12",
+      "href": "https://www.youtube.com/watch?v=P3jFI-VpyLg&t=7940s",
+      "status": 0,
+      "error": "fetch failed",
+      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
+      "page": "https://adbles.com/posts/vibe-coding-bootcamp-11",
+      "href": "https://www.youtube.com/watch?v=P3jFI-VpyLg&t=7677s",
+      "status": 0,
+      "error": "fetch failed",
+      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
+      "page": "https://adbles.com/posts/vibe-coding-bootcamp-10",
+      "href": "https://www.youtube.com/watch?v=P3jFI-VpyLg&t=6948s",
+      "status": 0,
+      "error": "fetch failed",
+      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
+      "page": "https://adbles.com/posts/vibe-coding-bootcamp-9",
+      "href": "https://www.youtube.com/watch?v=P3jFI-VpyLg&t=6405s",
+      "status": 0,
+      "error": "fetch failed",
+      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
+      "page": "https://adbles.com/posts/vibe-coding-bootcamp-8",
+      "href": "https://www.youtube.com/watch?v=P3jFI-VpyLg&t=5911s",
+      "status": 0,
+      "error": "fetch failed",
+      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
+      "page": "https://adbles.com/posts/vibe-coding-bootcamp-7",
+      "href": "https://www.youtube.com/watch?v=P3jFI-VpyLg&t=5206s",
+      "status": 0,
+      "error": "fetch failed",
+      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
+      "page": "https://adbles.com/posts/vibe-coding-bootcamp-6",
+      "href": "https://www.youtube.com/watch?v=P3jFI-VpyLg&t=4518s",
+      "status": 0,
+      "error": "fetch failed",
+      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
+      "page": "https://adbles.com/posts/vibe-coding-bootcamp-5",
+      "href": "https://www.youtube.com/watch?v=P3jFI-VpyLg&t=3129s",
+      "status": 0,
+      "error": "fetch failed",
+      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
+      "page": "https://adbles.com/posts/vibe-coding-bootcamp-4",
+      "href": "https://www.youtube.com/watch?v=P3jFI-VpyLg&t=1891s",
+      "status": 0,
+      "error": "fetch failed",
+      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
+      "page": "https://adbles.com/posts/vibe-coding-bootcamp-3",
+      "href": "https://www.youtube.com/watch?v=P3jFI-VpyLg&t=1464s",
+      "status": 0,
+      "error": "fetch failed",
+      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
+      "page": "https://adbles.com/posts/vibe-coding-bootcamp-2",
+      "href": "https://www.youtube.com/watch?v=P3jFI-VpyLg&t=983s",
       "status": 0,
       "error": "fetch failed",
       "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
