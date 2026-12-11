@@ -3,16 +3,16 @@
   "label": "애드블스 허브",
   "domain": "adbles.com",
   "repo": "psaksg-debug/teogisa",
-  "scannedAt": "2026-12-10T14:07:42.516Z",
-  "pagesCrawled": 97,
-  "sitemapUrls": 71,
-  "externalChecked": 125,
+  "scannedAt": "2026-12-11T14:40:41.475Z",
+  "pagesCrawled": 98,
+  "sitemapUrls": 72,
+  "externalChecked": 130,
   "summary": {
     "high": 1,
-    "medium": 16,
-    "low": 4
+    "medium": 17,
+    "low": 2
   },
-  "occurrences": 46,
+  "occurrences": 45,
   "findings": [
     {
       "severity": "high",
@@ -92,6 +92,16 @@
       "status": 404,
       "refs": 1,
       "text": "질병 정보 자세히 보기 ↗",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://adbles.com/posts/national-pension-voluntary-continuation-after-60",
+      "href": "https://law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1029855863",
+      "status": 404,
+      "refs": 1,
+      "text": "국가법령정보센터 · 국민연금법 제13조(임의계속가입자)",
       "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
     },
     {
@@ -207,26 +217,8 @@
     {
       "severity": "low",
       "kind": "external-unreachable",
-      "page": "https://adbles.com/official-info",
-      "href": "https://www.work24.go.kr",
-      "status": 0,
-      "error": "fetch failed",
-      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
-    },
-    {
-      "severity": "low",
-      "kind": "external-unreachable",
       "page": "https://adbles.com/posts/unemployment-benefit-180-days-insured-period-how-to-count",
       "href": "https://ei.work24.go.kr/ei/eim/eg/ei/eiEminsr/retrievePb191Info.do",
-      "status": 0,
-      "error": "fetch failed",
-      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
-    },
-    {
-      "severity": "low",
-      "kind": "external-unreachable",
-      "page": "https://adbles.com/posts/noranwoosan-mutual-aid-guide",
-      "href": "https://www.8899.or.kr",
       "status": 0,
       "error": "fetch failed",
       "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
