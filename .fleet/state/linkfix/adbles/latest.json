@@ -3,16 +3,16 @@
   "label": "애드블스 허브",
   "domain": "adbles.com",
   "repo": "psaksg-debug/teogisa",
-  "scannedAt": "2026-12-11T14:40:41.475Z",
+  "scannedAt": "2026-12-12T14:33:41.466Z",
   "pagesCrawled": 98,
   "sitemapUrls": 72,
   "externalChecked": 130,
   "summary": {
     "high": 1,
     "medium": 17,
-    "low": 2
+    "low": 4
   },
-  "occurrences": 45,
+  "occurrences": 47,
   "findings": [
     {
       "severity": "high",
@@ -217,8 +217,26 @@
     {
       "severity": "low",
       "kind": "external-unreachable",
+      "page": "https://adbles.com/official-info",
+      "href": "https://www.work24.go.kr",
+      "status": 0,
+      "error": "fetch failed",
+      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
       "page": "https://adbles.com/posts/unemployment-benefit-180-days-insured-period-how-to-count",
       "href": "https://ei.work24.go.kr/ei/eim/eg/ei/eiEminsr/retrievePb191Info.do",
+      "status": 0,
+      "error": "fetch failed",
+      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
+      "page": "https://adbles.com/posts/noranwoosan-mutual-aid-guide",
+      "href": "https://www.8899.or.kr",
       "status": 0,
       "error": "fetch failed",
       "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
